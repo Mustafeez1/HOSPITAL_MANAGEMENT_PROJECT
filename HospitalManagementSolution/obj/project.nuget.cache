@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "tjxN7krJLRM=",
+  "success": true,
+  "projectFilePath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/mustafeezullakhansuryazi/.nuget/packages/microsoft.netcore.app.ref/9.0.11/microsoft.netcore.app.ref.9.0.11.nupkg.sha512",
+    "/Users/mustafeezullakhansuryazi/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.11/microsoft.aspnetcore.app.ref.9.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}
