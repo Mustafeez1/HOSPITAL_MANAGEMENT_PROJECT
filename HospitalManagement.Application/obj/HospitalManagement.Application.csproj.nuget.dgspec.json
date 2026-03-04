@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagement.Application/HospitalManagement.Application.csproj": {}
+    "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagement.Application/HospitalManagement.Application.csproj": {}
   },
   "projects": {
-    "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagement.Application/HospitalManagement.Application.csproj": {
+    "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagement.Application/HospitalManagement.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagement.Application/HospitalManagement.Application.csproj",
+        "projectUniqueName": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagement.Application/HospitalManagement.Application.csproj",
         "projectName": "HospitalManagement.Application",
-        "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagement.Application/HospitalManagement.Application.csproj",
+        "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagement.Application/HospitalManagement.Application.csproj",
         "packagesPath": "/Users/mustafeezullakhansuryazi/.nuget/packages/",
-        "outputPath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagement.Application/obj/",
+        "outputPath": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagement.Application/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/mustafeezullakhansuryazi/.nuget/NuGet/NuGet.Config"
@@ -26,11 +26,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagement.Infrastructure/HospitalManagement.Infrastructure.csproj": {
-                "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagement.Infrastructure/HospitalManagement.Infrastructure.csproj"
+              "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagement.Infrastructure/HospitalManagement.Infrastructure.csproj": {
+                "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagement.Infrastructure/HospitalManagement.Infrastructure.csproj"
               },
-              "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj": {
-                "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj"
+              "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj": {
+                "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj"
               }
             }
           }
@@ -80,14 +80,14 @@
         }
       }
     },
-    "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagement.Infrastructure/HospitalManagement.Infrastructure.csproj": {
+    "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagement.Infrastructure/HospitalManagement.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagement.Infrastructure/HospitalManagement.Infrastructure.csproj",
+        "projectUniqueName": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagement.Infrastructure/HospitalManagement.Infrastructure.csproj",
         "projectName": "HospitalManagement.Infrastructure",
-        "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagement.Infrastructure/HospitalManagement.Infrastructure.csproj",
+        "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagement.Infrastructure/HospitalManagement.Infrastructure.csproj",
         "packagesPath": "/Users/mustafeezullakhansuryazi/.nuget/packages/",
-        "outputPath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagement.Infrastructure/obj/",
+        "outputPath": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagement.Infrastructure/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/mustafeezullakhansuryazi/.nuget/NuGet/NuGet.Config"
@@ -102,8 +102,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj": {
-                "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj"
+              "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj": {
+                "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj"
               }
             }
           }
@@ -175,14 +175,14 @@
         }
       }
     },
-    "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj": {
+    "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj",
+        "projectUniqueName": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj",
         "projectName": "HospitalManagement.Domain",
-        "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj",
+        "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj",
         "packagesPath": "/Users/mustafeezullakhansuryazi/.nuget/packages/",
-        "outputPath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/obj/",
+        "outputPath": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagementSolution/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/mustafeezullakhansuryazi/.nuget/NuGet/NuGet.Config"

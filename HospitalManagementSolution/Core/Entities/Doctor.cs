@@ -15,6 +15,6 @@ public class Doctor
         Specialization = specialization;
         ConsultantFee = fee;
     }
-    ICollection<Patient> _patients;
+    
     
 }

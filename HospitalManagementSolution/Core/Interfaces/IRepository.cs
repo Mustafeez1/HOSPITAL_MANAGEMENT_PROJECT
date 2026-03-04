@@ -4,9 +4,9 @@ namespace HospitalManagement.Domain.Core.Interfaces;
 
 public interface IRepository<T>
 {
-    T Add();
-    T GetAll();
-    T GetById();
-    T Update();
-    T Delete();
+    void Add(T entity);
+    List<T> GetAll();
+    T GetById(int id);
+    void Update(T entity);
+    void Delete(int id);
 }

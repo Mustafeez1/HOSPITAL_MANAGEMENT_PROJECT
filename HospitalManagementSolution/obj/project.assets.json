@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj",
+      "projectUniqueName": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj",
       "projectName": "HospitalManagement.Domain",
-      "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj",
+      "projectPath": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagementSolution/HospitalManagement.Domain.csproj",
       "packagesPath": "/Users/mustafeezullakhansuryazi/.nuget/packages/",
-      "outputPath": "/Users/mustafeezullakhansuryazi/Desktop/INCREMENTAL PROJECT/HospitalManagementSolution/obj/",
+      "outputPath": "/Users/mustafeezullakhansuryazi/Desktop/HOSPITAL_MANAGEMENT_INCREMENTAL_PROJECT/HospitalManagementSolution/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/mustafeezullakhansuryazi/.nuget/NuGet/NuGet.Config"
